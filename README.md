@@ -1,4 +1,4 @@
-<img src="assets/avatar_navy.png" width="150" alt="Alex Chen">
+<img src="assets/avatar_photo.png" width="150" alt="Alex Chen">
 
 ### Alex Chen
 Technical recruiter — infrastructure & trading systems.
